@@ -4,6 +4,10 @@ Ferramenta de linha de comando para inventariar portas TCP, comparar o resultado
 
 **Projeto pessoal de portfólio criado em 2026.** A demonstração usa inventário e pacotes, incluídos no repositório. Ela permite conhecer o fluxo sem acessar uma rede real.
 
+![Painel de auditoria defensiva: dados fictícios e distribuição de prioridade](docs/painel-demo.svg)
+
+**Aprenda a interpretar os achados:** [guia de triagem defensiva](docs/triagem-defensiva.md) · [relatório sintético](docs/exemplo-relatorio.md).
+
 ## Funcionalidades
 
 - Inventário TCP por conexão, com rede e portas definidas explicitamente.
@@ -159,6 +163,14 @@ python -m rede_audit audit --snapshot reports/scan.json --baseline config/baseli
 A baseline é uma referência aprovada para comparação. Atualize-a após revisar uma mudança legítima, em vez de aprovar automaticamente tudo o que aparece em um novo snapshot.
 
 O arquivo PCAP é analisado integralmente, inclusive endereços que estejam fora do CIDR do inventário. Os achados indicam sua origem (`inventory` ou `pcap`); não existe filtro implícito de pacotes pelo escopo do scan.
+
+## Reproduzir o resumo visual (sem rede)
+
+O painel acima é derivado do relatório JSON sintético versionado, sem incluir endereços ou evidências brutas. O gerador valida as contagens antes de renderizar e rejeita relatórios fora do modo de demonstração.
+
+```powershell
+python scripts/generate_demo_summary.py --write
+```
 
 ## Testes
 
