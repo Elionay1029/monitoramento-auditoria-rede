@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+<title id="title">Auditoria defensiva de rede — demonstração sintética</title>
+<desc id="desc">4 hosts no inventário, 3 hosts responsivos, 5 portas abertas, 16 pacotes analisados; 5 achados para revisão. 1 prioridade alta, 3 prioridade média, 1 prioridade baixa, 0 prioridade informativa. Não confirma incidentes.</desc>
+<rect width="960" height="480" rx="18" fill="#0e1924"/>
+<g font-family="system-ui, sans-serif">
+<text x="36" y="40" fill="#78dec2" font-size="14" font-weight="700" letter-spacing="2">CIBERSEGURANÇA DEFENSIVA · DADOS FICTÍCIOS</text>
+<text x="36" y="80" fill="#f0f8fa" font-size="32" font-weight="750">Painel de auditoria de rede</text>
+<text x="36" y="105" fill="#a5bac9" font-size="16">Inventário, comparação com baseline e análise de arquivo local</text>
+<rect x="36" y="130" width="207" height="92" rx="12" fill="#172c39" stroke="#36525d"/>
+<text x="51" y="160" fill="#c1d2da" font-size="14">Hosts no inventário</text>
+<text x="51" y="199" fill="#effafa" font-size="34" font-weight="750">4</text>
+<rect x="263" y="130" width="207" height="92" rx="12" fill="#172c39" stroke="#36525d"/>
+<text x="278" y="160" fill="#c1d2da" font-size="14">Hosts responsivos</text>
+<text x="278" y="199" fill="#effafa" font-size="34" font-weight="750">3</text>
+<rect x="490" y="130" width="207" height="92" rx="12" fill="#172c39" stroke="#36525d"/>
+<text x="505" y="160" fill="#c1d2da" font-size="14">Portas abertas</text>
+<text x="505" y="199" fill="#effafa" font-size="34" font-weight="750">5</text>
+<rect x="717" y="130" width="207" height="92" rx="12" fill="#172c39" stroke="#36525d"/>
+<text x="732" y="160" fill="#c1d2da" font-size="14">Pacotes analisados</text>
+<text x="732" y="199" fill="#effafa" font-size="34" font-weight="750">16</text>
+<text x="36" y="264" fill="#effafa" font-size="21" font-weight="700">Prioridade de revisão</text>
+<text x="924" y="264" fill="#a5bac9" font-size="16" text-anchor="end">5 achados no exemplo</text>
+<text x="36" y="313" fill="#dce8ed" font-size="15">Alta</text>
+<rect x="168" y="298" width="610" height="18" rx="9" fill="#223745"/>
+<rect x="168" y="298" width="122" height="18" rx="9" fill="#ffbd84"/>
+<text x="818" y="313" fill="#ffbd84" font-size="16" font-weight="700">1</text>
+<text x="36" y="350" fill="#dce8ed" font-size="15">Média</text>
+<rect x="168" y="335" width="610" height="18" rx="9" fill="#223745"/>
+<rect x="168" y="335" width="366" height="18" rx="9" fill="#b4a6f4"/>
+<text x="818" y="350" fill="#b4a6f4" font-size="16" font-weight="700">3</text>
+<text x="36" y="387" fill="#dce8ed" font-size="15">Baixa</text>
+<rect x="168" y="372" width="610" height="18" rx="9" fill="#223745"/>
+<rect x="168" y="372" width="122" height="18" rx="9" fill="#79ddbe"/>
+<text x="818" y="387" fill="#79ddbe" font-size="16" font-weight="700">1</text>
+<text x="36" y="424" fill="#dce8ed" font-size="15">Informativa</text>
+<rect x="168" y="409" width="610" height="18" rx="9" fill="#223745"/>
+<rect x="168" y="409" width="0" height="18" rx="9" fill="#91abc1"/>
+<text x="818" y="424" fill="#91abc1" font-size="16" font-weight="700">0</text>
+<text x="36" y="466" fill="#a5bac9" font-size="13">Sinais para investigação. Não representam invasões confirmadas nem dados de uma rede real.</text>
+</g></svg>
